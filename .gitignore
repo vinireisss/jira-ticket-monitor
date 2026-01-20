@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+.venv/
+env/
+.env
+
+# Distribution / Build
+dist/
+build/
+*.egg-info/
+*.dmg
+*.app
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Config with sensitive data (user creates their own)
+config.json
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
